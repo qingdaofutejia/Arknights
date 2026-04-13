@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: dyn_illust_char_4087_ines_boc#8_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: a35c198864abb3944827d5666aa3be6f, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 6f0392591ba50444692aa46b80fa198a, type: 2}
+  - {fileID: 2100000, guid: 0fd203d7e87377f4d917f7882eae1d30, type: 2}
+  - {fileID: 2100000, guid: 9d3bbf18a1c37de4e9d9662b9cce94b3, type: 2}
